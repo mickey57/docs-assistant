@@ -1,0 +1,8 @@
+.env
+*.key
+target/
+build/
+.idea/
+*.iml
+__pycache__/
+.venv/
